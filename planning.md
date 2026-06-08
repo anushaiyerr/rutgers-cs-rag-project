@@ -11,6 +11,8 @@
 
 <!-- What domain did you choose? Why is this knowledge valuable and hard to find through official channels? -->
 
+I chose the domain of reviews for Rutgers Computer Science professors. This knowledge is valuable because students frequently make decisions about course selection, scheduling, and professors based on experiences about professors that are not reflected in official university materials. Rutgers provides official information about the background of professors, but no information about their teaching style or course difficulty.
+
 ---
 
 ## Documents
@@ -18,18 +20,18 @@
 <!-- List your specific sources: URLs, subreddit names, forum threads, or file descriptions.
      Aim for at least 10 sources that together cover different subtopics or perspectives within your domain. -->
 
-| # | Source | Description | URL or location |
-|---|--------|-------------|-----------------|
-| 1 | | | |
-| 2 | | | |
-| 3 | | | |
-| 4 | | | |
-| 5 | | | |
-| 6 | | | |
-| 7 | | | |
-| 8 | | | |
-| 9 | | | |
-| 10 | | | |
+| #   | Source | Description | URL or location |
+| --- | ------ | ----------- | --------------- |
+| 1   |        |             |                 |
+| 2   |        |             |                 |
+| 3   |        |             |                 |
+| 4   |        |             |                 |
+| 5   |        |             |                 |
+| 6   |        |             |                 |
+| 7   |        |             |                 |
+| 8   |        |             |                 |
+| 9   |        |             |                 |
+| 10  |        |             |                 |
 
 ---
 
@@ -71,13 +73,13 @@
      is right or wrong. "What are good dining halls?" is too vague.
      "What do students say about wait times at [dining hall name] during lunch?" is testable. -->
 
-| # | Question | Expected answer |
-|---|----------|-----------------|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
+| #   | Question | Expected answer |
+| --- | -------- | --------------- |
+| 1   |          |                 |
+| 2   |          |                 |
+| 3   |          |                 |
+| 4   |          |                 |
+| 5   |          |                 |
 
 ---
 
